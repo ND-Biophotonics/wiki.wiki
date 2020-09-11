@@ -1,0 +1,2 @@
+## Overview
+[ssfdpm](https://github.com/ND-Biophotonics/ssfdpm) is our program for processing data acquired on the [mDOSI]() and [LBS]() instruments. It is a fork of a GUI initially developed at the Beckman Laser Institute. Basic settings can be changed in the bulkprocessing.m script
